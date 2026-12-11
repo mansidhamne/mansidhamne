@@ -22,7 +22,7 @@ I work on **ML systems and reliable AI**: making LLM serving fast and agents rob
 
 [**KVSim**](https://github.com/mansidhamne/kvsim) is a KV-cache-aware router and step-level simulator for multi-turn VLM serving on vLLM, built and measured on two Tesla T4s. Cache-aware routing cuts TTFT p99 by **38%** against round-robin on VisionArena, and gets 40% more cache hits than session affinity on the Mooncake trace. The simulator traced the decode-latency tail to the unchunked vision encoder: moving the encoder to its own GPU cut decode stalls by **73%**.
 
-### 🛟 When Restart Is Not Recovery
+### 🛟 Trace, Repair, Replay: Selective Recovery in Agentic Crews
 
 <a href="https://github.com/mansidhamne/agent-state-recovery"><img alt="GitHub stars" src="https://img.shields.io/github/stars/mansidhamne/agent-state-recovery?style=for-the-badge&logo=github&label=Star" height="28"></a>
 
